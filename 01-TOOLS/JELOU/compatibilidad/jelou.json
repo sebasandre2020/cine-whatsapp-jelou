@@ -1,0 +1,4 @@
+{
+  "function": "cine-compatibilidad-local",
+  "entrypoint": "index.ts"
+}

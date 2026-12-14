@@ -1,0 +1,33 @@
+{
+  "name": "jelou-test-v2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "packageManager": "npm@11.12.1",
+  "scripts": {
+    "build": "tsc",
+    "check": "biome check src test",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "verify": "npm run check && npm run build && npm test",
+    "demo": "node src/demo.ts",
+    "studio": "node src/studio.ts",
+    "chat": "node src/chat.ts",
+    "pg:windows": "npm install --prefix .rsc/pg-test-local --ignore-scripts --no-fund --no-audit --no-save @embedded-postgres/windows-x64@17.12.0-beta.19",
+    "seats": "node test/booking-demo.ts",
+    "benchmark": "node test/benchmark.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "pg": "8.23.1",
+    "uqr": "0.1.3"
+  }
+}
