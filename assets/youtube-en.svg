@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="224" viewBox="0 0 1040 224" role="img" aria-labelledby="title description">
+  <title id="title">Watch on YouTube</title>
+  <desc id="description">Spanish-language demo of the Jelou movie booking assistant.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="0.4">
+      <stop stop-color="#081D2A"/>
+      <stop offset="1" stop-color="#114657"/>
+    </linearGradient>
+    <clipPath id="ticket">
+      <path d="M24 0H799a17 17 0 0 0 34 0H1016Q1040 0 1040 24V200Q1040 224 1016 224H833a17 17 0 0 0-34 0H24Q0 224 0 200V24Q0 0 24 0Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ticket)">
+    <rect width="1040" height="224" fill="url(#paper)"/>
+    <rect x="816" width="224" height="224" fill="#52E0CE"/>
+    <path d="M816 25V199" stroke="#31818A" stroke-width="3" stroke-dasharray="7 7"/>
+    <g transform="translate(52 50)">
+      <path fill="#FF0033" d="M176 20C174 11 167 5 158 3C145 0 90 0 90 0S35 0 22 3C13 5 6 11 4 20C0 33 0 62 0 62S0 91 4 104C6 113 13 119 22 121C35 124 90 124 90 124S145 124 158 121C167 119 174 113 176 104C180 91 180 62 180 62S180 33 176 20Z"/>
+      <path fill="white" d="M72 35V89L119 62Z"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="270" y="106" fill="white" font-weight="700" font-size="46" letter-spacing="-1">Watch on YouTube</text>
+      <text x="320" y="157" fill="#BDF4EB" font-weight="400" font-size="30">Demo in Spanish</text>
+    </g>
+    <g transform="translate(272 132)" fill="#52E0CE">
+      <path d="M1 8H7L16 1V27L7 20H1Z"/>
+      <path d="M22 8Q28 14 22 20M27 3Q38 14 27 25" fill="none" stroke="#52E0CE" stroke-width="3.3" stroke-linecap="round"/>
+    </g>
+    <g fill="#0C3242" transform="translate(924 108)">
+      <path d="M0 61C39 61 45 44 79 59" fill="none" stroke="#0C3242" stroke-width="8" stroke-linecap="round"/>
+      <circle r="65"/>
+      <g fill="#52E0CE">
+        <circle r="7"/>
+        <circle cy="-38" r="15"/>
+        <circle cx="36" cy="-12" r="15"/>
+        <circle cx="22" cy="31" r="15"/>
+        <circle cx="-22" cy="31" r="15"/>
+        <circle cx="-36" cy="-12" r="15"/>
+      </g>
+    </g>
+  </g>
+</svg>

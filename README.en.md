@@ -1,6 +1,8 @@
 # Movie tickets on WhatsApp with Jelou
 
-[Español](README.md) · **English** · **[Watch the demo on YouTube (in Spanish)](https://youtu.be/Gw6umJOOuGs)**
+[Español](README.md) · **English**
+
+[![Watch the demo on YouTube (in Spanish)](assets/youtube-en.svg)](https://youtu.be/Gw6umJOOuGs)
 
 ![Jelou Brain Studio](https://img.shields.io/badge/Jelou-Brain_Studio-006D77?style=flat)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-167D50?style=flat&logo=whatsapp&logoColor=white)

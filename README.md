@@ -1,6 +1,8 @@
 # Cine por WhatsApp con Jelou
 
-**Español** · [English](README.en.md) · **[Ver la demo en YouTube (en español)](https://youtu.be/Gw6umJOOuGs)**
+**Español** · [English](README.en.md)
+
+[![Ver la demo en YouTube (en español)](assets/youtube-es.svg)](https://youtu.be/Gw6umJOOuGs)
 
 ![Jelou Brain Studio](https://img.shields.io/badge/Jelou-Brain_Studio-006D77?style=flat)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-167D50?style=flat&logo=whatsapp&logoColor=white)
